@@ -1,0 +1,8 @@
+{
+  "name": "lab-03-ci",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "devDependencies": {
+    "turbo": "^2.11.13"
+  }
+}
