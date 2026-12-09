@@ -29,4 +29,6 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Lint and build
-        run: pnpm turbo run lint build
+        run: pnpm turbo run lint build --affected          # ← 영향 범위만
+        env:
+          TURBO_SCM_BASE: origin/${{ github.base_ref }}    # ← 기준은 PR이 향하는 브랜치
