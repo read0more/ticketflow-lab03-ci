@@ -1,1 +1,1 @@
-export const siteName = 'Ticketflow'
+export const title = 'Ticketflow'
